@@ -77,7 +77,7 @@ src/main/resources
 
 * `V1__Create_products_table.sql` → Criação da tabela `products`.
 * `V2__Add_category_to_products.sql` → Inclusão da coluna `category`.
-* `V3__Insert_initial_products.sql` → Inserção de registros iniciais (`Camiseta`, `Fone de Ouvido`, `Caneca`).
+* `V3__Insert_initial_products.sql` → Inserção de registros iniciais (`Camiseta`, `Copo`, `Caixa de som`).
 
 ---
 
